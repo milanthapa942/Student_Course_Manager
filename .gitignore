@@ -3,9 +3,17 @@
 
 # Secrets
 .env
+.env.test
 
 # Python cache
 __pycache__/
+*.pyc
 
-# Secrets
-.env
+# Testing cache
+.pytest_cache/
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/

@@ -2,28 +2,19 @@
 
 ## 1. Team Members and Main Responsibilities
 
-### [Sobita Khadka] – Database Management
+### Sobita Khadka – Database Management, Testing & Documentation
 - Maintain the MySQL `student_manager` database.
 - Ensure foreign key constraints and relationships are working correctly.
-- Help team members with SQL queries and data consistency.
-- Support database integration and troubleshoot connection errors.
-
-### [Milan Thapa] – Student Module and Backend
-- Develop reusable Python functions for MySQL connection (`db.py`).
-- Implement backend CRUD operations for Students (`crud.py`).
-- Implement data validation rules (`validators.py`).
-- Develop the main Streamlit app pages (`app.py`).
-
-### [Milan Thapa] – Course Module
-- Manage the `courses` table and seed data.
-- Implement the backend function to list all courses for the UI dropdown.
-- Ensure that assigning a course to a student works correctly in the database.
-
-### [Sobita Khadka] – Testing, Documentation and Collaboration
-- Maintain the GitHub repository and review Pull Requests.
-- Prepare and update `README.md`.
-- Write automated tests using `pytest` for models and validators.
+- Write automated tests using `pytest` for validation logic.
+- Maintain the GitHub repository and prepare/update the `README.md`.
 - Coordinate team contributions and prepare the final presentation.
+
+### Milan Thapa – Student Module, Backend & UI
+- Develop reusable Python functions for the MySQL connection (`database.py`).
+- Implement backend CRUD operations for Students (`student_operations.py`).
+- Implement data validation rules (`validation.py`).
+- Develop the main Streamlit app pages and forms (`app.py`).
+- Manage the `courses` table and backend functions to list courses for the UI.
 
 ---
 
@@ -32,14 +23,15 @@
 2. Communicate regularly via chat/meetings.
 3. Commit and push code to GitHub regularly (at least twice a week).
 4. Use Pull Requests (PRs) for code review before merging.
-5. Do not push sensitive data (like the `.env` password file) to GitHub.
+5. **Never push sensitive data** (like the `.env` file containing database passwords) to GitHub.
 6. Test code locally before pushing.
-7. All members participate in integration testing.
+7. All members must participate in integration testing.
 
 ---
 
 ## 3. Project Communication and GitHub Workflow
-- GitHub is used for code and documentation.
-- Code must be modular (separate files for DB, models, CRUD).
+- GitHub is used for version control, code sharing, and documentation.
+- Code must be modular (separate files for database connection, operations, validation, and UI).
 - Updates to the database schema must be communicated to all members.
 - Review the overall project progress regularly and adjust scope if needed.
+- If a bug is found, the team member who wrote the code is responsible for debugging it, with help from the other member.

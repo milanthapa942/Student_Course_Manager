@@ -24,9 +24,9 @@ The purpose is to create a simple system that makes it easier to manage student 
 
 ## 5. Non-Functional Requirements
 - Validate user input and display clear error messages.
-- Store database changes reliably using transactions (`commit()`).
+- Store database changes reliably using transactions (`commit()` and `rollback()`).
 - Provide a simple, user-friendly Streamlit interface.
-- Organise Python code into reusable modules (e.g., `db.py`, `crud.py`, `models.py`).
+- Organise Python code into reusable modules (`app.py`, `database.py`, `validation.py`, `student_operations.py`).
 - Write automated tests using `pytest`.
 
 ## 6. Database
@@ -34,15 +34,16 @@ The purpose is to create a simple system that makes it easier to manage student 
 
 **Main tables:**
 - `courses` (course_id, course_code, course_name, credits)
-- `students` (student_id, first_name, last_name, email, date_of_birth, course_id)
+- `students` (student_id, first_name, last_name, email, date_of_birth)
 
-The `students` table contains a Foreign Key (`course_id`) linked to the `courses` table with `ON DELETE SET NULL` constraint.
+The database design links students to courses using a foreign key relationship to maintain data integrity.
 
 ## 7. Technologies
 - **Python** – application logic and backend.
 - **Streamlit** – graphical user interface.
 - **MySQL** – database management.
 - **mysql-connector-python** – Python and MySQL connection.
+- **Pandas** – Data formatting for the UI.
 - **GitHub** – version control and collaboration.
 - **pytest** – automated testing.
 - **python-dotenv** – secure environment variable management.
@@ -51,17 +52,16 @@ The `students` table contains a Foreign Key (`course_id`) linked to the `courses
 | Week | Main activities |
 |---|---|
 | Weeks 1–2 | Project planning, requirements, and DB practice |
-| Week 3 | Database integration and UI design |
-| Weeks 4–5 | Student CRUD implementation and Streamlit forms |
-| Week 6 | Testing, validation, and error handling |
-| Week 7 | Documentation and final improvements |
-| Week 8 | Final testing, demonstration, and submission |
+| Week 3 | Database integration and Streamlit UI design |
+| Week 4 | Student CRUD implementation and validation |
+| Week 5 | Error handling, automated testing (pytest), and debugging |
+| Week 6 | Feature completion (Edit/Delete) and final testing |
+| Week 7 | Documentation, screenshots, and final improvements |
+| Week 8 | Final submission and presentation |
 
 ## 9. Team Organisation
-- **[Sobita Khadka]** – Database Management
-- **[Milan Thapa]** – Student Module and Backend
-- **[Milan Thapa]** – Course Module
-- **[Sobita Khadka]** – Testing, Documentation and Collaboration
+- **Sobita Khadka** – Database Management, Testing, Documentation and Collaboration.
+- **Milan Thapa** – Student Module, Course Module, Backend, and UI Development.
 
 ## 10. Expected Outcome
-The final result will be a working Student Course Manager with full CRUD operations, search functionality, course assignments, MySQL integration, and a Streamlit interface.
+The final result will be a working Student Course Manager with full CRUD operations, search functionality, data validation, MySQL integration, automated testing, and a Streamlit interface.

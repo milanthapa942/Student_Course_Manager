@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.5, pytest-9.1.1, pluggy-1.7.0 -- /Users/milanthapamagar/Documents/Student_Course_Manager/.venv/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /Users/milanthapamagar/Documents/Student_Course_Manager
+collecting ... collected 5 items
+
+test_integration_db.py::test_connection_to_test_database PASSED          [ 20%]
+test_integration_db.py::test_insert_student_persists_in_database PASSED  [ 40%]
+test_integration_db.py::test_duplicate_email_raises_integrity_error PASSED [ 60%]
+test_integration_db.py::test_join_student_with_course PASSED             [ 80%]
+test_integration_db.py::test_delete_student_cascades_to_enrollments PASSED [100%]
+
+============================== 5 passed in 0.13s ===============================

@@ -47,9 +47,10 @@ Our group reviewed the planned MySQL database, `student_manager`.
 | Table | Purpose |
 |---|---|
 | `courses` | Stores course details (ID, code, name, credits) |
-| `students` | Stores student details and links to the course via Foreign Key |
+| `students` | Stores student personal details (name, email, DOB) |
+| `enrollments` | Links students to their chosen courses (Foreign Keys) |
 
-We discussed the relationships between the tables (`ON DELETE SET NULL`) and how they will support the application features.
+We discussed the relationships between the tables (e.g., `ON DELETE CASCADE`) and how they will support the application features.
 
 ## 5. Technologies and Tools
 | Technology / Tool | Purpose |
@@ -63,9 +64,8 @@ We discussed the relationships between the tables (`ON DELETE SET NULL`) and how
 | VS Code | Development environment |
 
 ## 6. Division of Team Responsibilities
-- **[Sobita Khadka] – Database Management:** Maintain the DB, handle schema, and constraints And Testing and Documentation: Maintain GitHub, write tests, and update README.
-- **[Milan Thapa] – Student Module and Backend:** Develop Python DB logic, validation, and Streamlit UI And Course Module: Handle course data, dropdowns, and relationships.
-
+- **Sobita Khadka – Database Management & Documentation:** Maintain the MySQL database, handle the schema and constraints, manage the GitHub repository, write automated tests, and update the README.
+- **Milan Thapa – Student Module, Backend & UI:** Develop the Python database logic, write validation rules, build the Streamlit user interface, and handle the course dropdowns and relationships.
 
 ## 7. Project Planning and Milestones
 | Week | Planned Activities |
@@ -73,15 +73,13 @@ We discussed the relationships between the tables (`ON DELETE SET NULL`) and how
 | Week 1 | Project introduction, requirements, and planning |
 | Week 2 | Python and MySQL database practice |
 | Week 3 | Database integration and Streamlit UI |
-| Week 4 | Student module development |
-| Week 5 | Feature completion and integration |
-| Week 6 | Testing and error handling |
-| Week 7 | Documentation and improvements |
-| Week 8 | Final testing and presentation |
+| Week 4 | Student module development and validation |
+| Week 5 | Feature completion, error handling, and testing |
+| Week 6 | Final documentation and submission |
 
 ## 8. Problems and Challenges
 - Understanding how to manage dates in Streamlit forms.
-- Reviewing the existing database structure and foreign key rules.
+- Reviewing the database structure and foreign key rules.
 - Planning how the UI would connect with the backend modules.
 
 ## 9. Learning Outcomes
@@ -89,7 +87,7 @@ By the end of Week 1, our group:
 - Understood the main purpose of the Student Course Manager.
 - Identified the functional and non-functional requirements.
 - Reviewed the planned MySQL database and its tables.
-- Divided responsibilities among all group members.
+- Divided responsibilities among both group members.
 - Prepared an initial development plan.
 
 ## 10. Conclusion
