@@ -38,6 +38,7 @@ GitHub	Code sharing and version control
 ## 5. Division of Team Responsibilities
 
 [Sobita Khadka] – Database Management & Documentation: Maintained the MySQL database, ensured the student_manager schema was created correctly, and documented the progress.
+
 [Milan Thapa] – Student Module and Backend: Developed the Python logic, wrote the SQL queries for inserting and retrieving students, and built the Streamlit UI forms.
 
 ## 6. Problems and Challenges
