@@ -34,6 +34,11 @@ All automated validation and integration tests pass successfully.
 - **Pytest** (Automated Testing)
 - **python-dotenv** (Secure credential management)
 
+
+## Admin Login
+- **Email:** `miilanthaapa@gmail.com`
+- **Password:** `Milan123`
+
 ## Project Structure
 ```text
 Student_Course_Manager/
@@ -49,3 +54,5 @@ Student_Course_Manager/
 └── tests/
     ├── test_validation.py      # Unit tests
     └── test_integration_db.py  # Database integration tests
+    
+    
